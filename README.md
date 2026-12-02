@@ -31,6 +31,9 @@ To compile this library, you'll need the following dependencies:
 On Debian and Ubuntu, `apt-get install git cmake build-essential` pulls in these
 and the git client used below.
 
+On openSUSE, `zypper install git cmake gcc gcc-c++ make` pulls in these and the
+git client used below.
+
 Follow these instructions to compile and install the library:
 ```
 git clone https://github.com/Pulse-Eight/platform.git
